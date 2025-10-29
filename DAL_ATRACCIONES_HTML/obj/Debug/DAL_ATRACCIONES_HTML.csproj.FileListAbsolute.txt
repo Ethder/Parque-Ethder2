@@ -1,0 +1,6 @@
+C:\Users\pablo\source\repos\ATRACCIONES_HTML\DAL_ATRACCIONES_HTML\bin\Debug\DAL_ATRACCIONES_HTML.dll
+C:\Users\pablo\source\repos\ATRACCIONES_HTML\DAL_ATRACCIONES_HTML\bin\Debug\DAL_ATRACCIONES_HTML.pdb
+C:\Users\pablo\source\repos\ATRACCIONES_HTML\DAL_ATRACCIONES_HTML\obj\Debug\DAL_ATRACCIONES_HTML.csproj.AssemblyReference.cache
+C:\Users\pablo\source\repos\ATRACCIONES_HTML\DAL_ATRACCIONES_HTML\obj\Debug\DAL_ATRACCIONES_HTML.csproj.CoreCompileInputs.cache
+C:\Users\pablo\source\repos\ATRACCIONES_HTML\DAL_ATRACCIONES_HTML\obj\Debug\DAL_ATRACCIONES_HTML.dll
+C:\Users\pablo\source\repos\ATRACCIONES_HTML\DAL_ATRACCIONES_HTML\obj\Debug\DAL_ATRACCIONES_HTML.pdb

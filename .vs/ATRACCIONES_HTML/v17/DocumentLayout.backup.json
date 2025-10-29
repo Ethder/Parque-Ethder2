@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5709BDC0-EE58-4701-B66A-54E2D7CEDCF1}|PL_ATRACCIONES_HTML\\PL_ATRACCIONES_HTML.csproj|c:\\users\\pablo\\source\\repos\\atracciones_html\\pl_atracciones_html\\frmatraccioneshtml.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{5709BDC0-EE58-4701-B66A-54E2D7CEDCF1}|PL_ATRACCIONES_HTML\\PL_ATRACCIONES_HTML.csproj|solutionrelative:pl_atracciones_html\\frmatraccioneshtml.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5709BDC0-EE58-4701-B66A-54E2D7CEDCF1}|PL_ATRACCIONES_HTML\\PL_ATRACCIONES_HTML.csproj|C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\pl_atracciones_html\\frmatraccioneshtml.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5709BDC0-EE58-4701-B66A-54E2D7CEDCF1}|PL_ATRACCIONES_HTML\\PL_ATRACCIONES_HTML.csproj|solutionrelative:pl_atracciones_html\\frmatraccioneshtml.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5709BDC0-EE58-4701-B66A-54E2D7CEDCF1}|PL_ATRACCIONES_HTML\\PL_ATRACCIONES_HTML.csproj|C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\pl_atracciones_html\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{5709BDC0-EE58-4701-B66A-54E2D7CEDCF1}|PL_ATRACCIONES_HTML\\PL_ATRACCIONES_HTML.csproj|solutionrelative:pl_atracciones_html\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5709BDC0-EE58-4701-B66A-54E2D7CEDCF1}|PL_ATRACCIONES_HTML\\PL_ATRACCIONES_HTML.csproj|C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\pl_atracciones_html\\js\\atracciones.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5709BDC0-EE58-4701-B66A-54E2D7CEDCF1}|PL_ATRACCIONES_HTML\\PL_ATRACCIONES_HTML.csproj|solutionrelative:pl_atracciones_html\\js\\atracciones.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095B4997-7239-4CFC-AF2C-013AEA2479E9}|BLL_ATRACCIONES_HTML\\BLL_ATRACCIONES_HTML.csproj|C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\bll_atracciones_html\\atracciones\\cls_atracciones_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095B4997-7239-4CFC-AF2C-013AEA2479E9}|BLL_ATRACCIONES_HTML\\BLL_ATRACCIONES_HTML.csproj|solutionrelative:bll_atracciones_html\\atracciones\\cls_atracciones_bll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C40D7AC1-647A-4FE2-9DE1-FA76DE2827CD}|DAL_ATRACCIONES_HTML\\DAL_ATRACCIONES_HTML.csproj|C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\dal_atracciones_html\\atracciones\\cls_atracciones_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C40D7AC1-647A-4FE2-9DE1-FA76DE2827CD}|DAL_ATRACCIONES_HTML\\DAL_ATRACCIONES_HTML.csproj|solutionrelative:dal_atracciones_html\\atracciones\\cls_atracciones_dal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAtraccionesHTML.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\PL_ATRACCIONES_HTML\\frmAtraccionesHTML.aspx.cs",
+              "RelativeDocumentMoniker": "PL_ATRACCIONES_HTML\\frmAtraccionesHTML.aspx.cs",
+              "ToolTip": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\PL_ATRACCIONES_HTML\\frmAtraccionesHTML.aspx.cs",
+              "RelativeToolTip": "PL_ATRACCIONES_HTML\\frmAtraccionesHTML.aspx.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAD4vxAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T09:07:47.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Atracciones.js",
+              "DocumentMoniker": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\PL_ATRACCIONES_HTML\\js\\Atracciones.js",
+              "RelativeDocumentMoniker": "PL_ATRACCIONES_HTML\\js\\Atracciones.js",
+              "ToolTip": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\PL_ATRACCIONES_HTML\\js\\Atracciones.js",
+              "RelativeToolTip": "PL_ATRACCIONES_HTML\\js\\Atracciones.js",
+              "ViewState": "AgIAAH4BAAAAAAAAAAAAAHABAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-10-25T08:00:18.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmAtraccionesHTML.aspx",
+              "DocumentMoniker": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\PL_ATRACCIONES_HTML\\frmAtraccionesHTML.aspx",
+              "RelativeDocumentMoniker": "PL_ATRACCIONES_HTML\\frmAtraccionesHTML.aspx",
+              "ToolTip": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\PL_ATRACCIONES_HTML\\frmAtraccionesHTML.aspx",
+              "RelativeToolTip": "PL_ATRACCIONES_HTML\\frmAtraccionesHTML.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-10-19T20:04:10.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\PL_ATRACCIONES_HTML\\css\\style.css",
+              "RelativeDocumentMoniker": "PL_ATRACCIONES_HTML\\css\\style.css",
+              "ToolTip": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\PL_ATRACCIONES_HTML\\css\\style.css",
+              "RelativeToolTip": "PL_ATRACCIONES_HTML\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-19T19:58:55.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "cls_Atracciones_DAL.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\DAL_ATRACCIONES_HTML\\Atracciones\\cls_Atracciones_DAL.cs",
+              "RelativeDocumentMoniker": "DAL_ATRACCIONES_HTML\\Atracciones\\cls_Atracciones_DAL.cs",
+              "ToolTip": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\DAL_ATRACCIONES_HTML\\Atracciones\\cls_Atracciones_DAL.cs",
+              "RelativeToolTip": "DAL_ATRACCIONES_HTML\\Atracciones\\cls_Atracciones_DAL.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:50:43.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "cls_Atracciones_BLL.cs",
+              "DocumentMoniker": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\BLL_ATRACCIONES_HTML\\Atracciones\\cls_Atracciones_BLL.cs",
+              "RelativeDocumentMoniker": "BLL_ATRACCIONES_HTML\\Atracciones\\cls_Atracciones_BLL.cs",
+              "ToolTip": "C:\\Users\\pablo\\source\\repos\\ATRACCIONES_HTML\\BLL_ATRACCIONES_HTML\\Atracciones\\cls_Atracciones_BLL.cs",
+              "RelativeToolTip": "BLL_ATRACCIONES_HTML\\Atracciones\\cls_Atracciones_BLL.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowC0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T19:49:56.669Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
